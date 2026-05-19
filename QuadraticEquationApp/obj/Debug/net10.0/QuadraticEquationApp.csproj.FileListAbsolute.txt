@@ -1,0 +1,14 @@
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\bin\Debug\net10.0\QuadraticEquationApp.exe
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\bin\Debug\net10.0\QuadraticEquationApp.deps.json
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\bin\Debug\net10.0\QuadraticEquationApp.runtimeconfig.json
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\bin\Debug\net10.0\QuadraticEquationApp.dll
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\bin\Debug\net10.0\QuadraticEquationApp.pdb
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.AssemblyInfoInputs.cache
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.AssemblyInfo.cs
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.csproj.CoreCompileInputs.cache
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.dll
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\refint\QuadraticEquationApp.dll
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.pdb
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\QuadraticEquationApp.genruntimeconfig.cache
+C:\Users\rasim\Desktop\Gr1-Unit-tests\QuadraticEquation\QuadraticEquationApp\obj\Debug\net10.0\ref\QuadraticEquationApp.dll

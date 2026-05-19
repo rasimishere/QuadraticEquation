@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="QuadraticEquationApp/QuadraticEquationApp.csproj" />
+  <Project Path="QuadraticEquationTests/QuadraticEquationTests.csproj" />
+</Solution>
